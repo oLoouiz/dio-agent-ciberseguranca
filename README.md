@@ -1,5 +1,3 @@
-<!-- ANTES DE PUBLICAR: coloque os prints na pasta evidencias/ com os nomes usados abaixo e apague este comentário. -->
-
 # 🛡️ DIO Agent: mentor de cibersegurança
 
 > Uma especialização do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) que analisa vulnerabilidades com você do jeito que um profissional de segurança faria: pergunta o contexto, avalia impacto, probabilidade e severidade e orienta a correção.
